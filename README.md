@@ -1,6 +1,6 @@
 # Machine Learning, from the ground up
 
-**My own ML course, built and documented in public** by [Teodor Cotovanu](https://theosux.github.io/).
+**My own ML course, built and documented in public** by [Teodor Cotovanu](https://teodorcotovanu.github.io/).
 
 Notes and notebooks, one phase at a time. First phase: a reproducible Python lab.
 
